@@ -2,31 +2,48 @@ body {
     color: white;
     background-color: black;
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
 }
 
 ul {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     list-style-type: none;
     align-items: center;
     padding: 16px;
+    padding-left: 0;
+    margin: 0;
 }
 
 a {
-    color: white;
+    color: #247BA0;
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
 }
 
+a:hover {
+    color: #82ffff;
+}
+
 header img {
-    position: relative;
     width: 150px;
     height: 150px;
     border: 5px solid #82ffff;
     border-radius: 50%;
 }
-
 
 .center {
     text-align: center;
@@ -39,20 +56,37 @@ h1 {
     -webkit-text-fill-color: transparent;
 }
 
+h3, h4 {
+    text-align: left;
+    color: #70ebff;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
 p {
     line-height: 1.5;
     font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 12px 0;
 }
 
 footer img {
     width: 40px;
     height: 40px;
 }
+
 .contato {
     width: 40px;
     height: 40px;
     vertical-align: middle;
-    padding: 20px 5px;
+    padding: 10px 5px;
 }
 
 footer {
@@ -60,44 +94,39 @@ footer {
     justify-content: center;
 }
 
-    footer a {
-        margin: 20px;
-        text-align: center;
-    }
+footer a {
+    margin: 20px;
+    text-align: center;
+}
 
-    footer p {
-        margin-top: 2px;
-    }
-
-.container {
-    padding: 0px 40px;
+footer p {
+    margin-top: 2px;
 }
 
 nav a {
     font-size: 20px;
 }
 
-    nav a:hover {
-        color: #247BA0;
-    }
+nav a:hover {
+    color: #82ffff;
+}
 
 ::-webkit-scrollbar {
     width: 10px;
     margin-top: 50px;
 }
 
-
 ::-webkit-scrollbar-track {
-    background-color: rgba(105,105,105,0.2);
+    background-color: rgba(105, 105, 105, 0.2);
 }
 
 ::-webkit-scrollbar-thumb {
     background-color: #70ebff;
     background: linear-gradient(to top, #247BA0, #82ffff 100%);
     border-radius: 10px;
-    border: 2px solid rgba(105,105,105);
+    border: 2px solid rgba(105, 105, 105);
 }
 
-    ::-webkit-scrollbar-thumb:hover {
-        background-color: #247BA0;
-    }
+::-webkit-scrollbar-thumb:hover {
+    background-color: #247BA0;
+}
